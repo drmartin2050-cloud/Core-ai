@@ -1,0 +1,6 @@
+{
+  "name": "Developer AI Agent",
+  "description": "An advanced AI-powered assistant platform for developers featuring Arabic/English bilingual support. Tools include code generation, repository analysis, code review, prompt optimization, HTML/CSS and React components generators, and n8n workflows builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
